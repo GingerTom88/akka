@@ -5,7 +5,7 @@ body {
 a.logo {
 	/*padding: 20px 0;*/
 	width: 100%;
-	background-color: #133536;
+	background-color: #0058a3;
 }
 a.logo img {
 	width: 85%;
@@ -20,7 +20,7 @@ a.logo img {
 	display: block;
 	visibility: visible;
 	text-align: center;
-	color: #bf8e4c;
+	color: #ffdf0f;
 	font-family: quicksandlight;
 	font-size: 20px;
 	font-weight: normal;
@@ -29,7 +29,7 @@ a.logo img {
 	text-decoration: none;
 	text-transform: uppercase;
 	width:30%;
-	background-color: #133536;
+	background-color: #0058a3;
 }
 
 #header ul {
@@ -245,7 +245,7 @@ a.logo img {
 #footer {
 	padding: 10px 0 25px;
 	height: 100px;
-	background-color: #133536;
+	background-color: #0058a3;
 }
 #footer div {
 	overflow: visible;
